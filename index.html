@@ -80,6 +80,20 @@
       .chip.green{background:var(--green);}
       .chip.purple{background:var(--purple);color:#fff;}
       .chip.yellow{background:var(--yellow);}
+      .dl-btn{
+        display:inline-block;margin-top:30px;
+        background:var(--green);color:var(--ink);
+        border:3px solid var(--ink);border-radius:999px;
+        font-family:"Fredoka",sans-serif;font-weight:600;font-size:clamp(1.15rem,3.4vw,1.45rem);
+        padding:16px 38px;text-decoration:none;
+        box-shadow:0 6px 0 rgba(4,20,48,.9);
+      }
+      .dl-btn:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(4,20,48,.9);}
+      .dl-btn:focus-visible{outline:4px solid var(--purple);outline-offset:3px;}
+      .get-card{padding:36px 26px;text-align:center;}
+      .get-card p{font-weight:700;color:#33507F;margin-top:10px;font-size:1.08rem;}
+      .get-card .repo-link{display:inline-block;margin-top:20px;font-weight:900;color:var(--blue-soft);font-size:1.02rem;}
+      .get-card .repo-link:focus-visible{outline:4px solid var(--purple);outline-offset:3px;border-radius:6px;}
       .doodle{position:absolute;pointer-events:none;opacity:.95;}
 
       /* ---------- SECTIONS ---------- */
@@ -277,6 +291,7 @@
           <span class="chip purple">32 groups</span>
           <span class="chip yellow">Every sound under 3 seconds</span>
         </div>
+        <a class="dl-btn" href="https://github.com/jordanalbiar/folding-sounds-apk/raw/main/folding-sounds-v2.7.apk">Download Folding Sounds v2.7 (APK, 20 MB)</a>
       </div>
     </header>
 
@@ -497,6 +512,19 @@
               <p>Build your own groups with the sounds you love most, so your top picks are always close by. Mix any sounds together, name the group, and it is ready in Quick Pick and the soundboard.</p>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GET FOLDING SOUNDS -->
+    <section aria-labelledby="get-h" style="padding-top:8px;">
+      <div class="wrap">
+        <div class="card get-card">
+          <h2 id="get-h" style="font-size:clamp(1.9rem,5vw,2.5rem);font-weight:700;color:var(--blue);">Get Folding Sounds</h2>
+          <p>This is the Folding Sounds v2.7 APK for the Motorola Razr.</p>
+          <a class="dl-btn" href="https://github.com/jordanalbiar/folding-sounds-apk/raw/main/folding-sounds-v2.7.apk">Download Folding Sounds v2.7 (APK, 20 MB)</a>
+          <br />
+          <a class="repo-link" href="https://github.com/jordanalbiar/folding-sounds-apk">See the APK repo on GitHub</a>
         </div>
       </div>
     </section>
